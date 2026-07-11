@@ -1,0 +1,37 @@
+{
+  "Monday": {
+    "breakfast": "oats-pb-banana",
+    "lunch": "chicken-rice-bowl",
+    "dinner": "pasta-creamy-tofu"
+  },
+  "Tuesday": {
+    "breakfast": "oats-pb-banana",
+    "lunch": "pasta-creamy-tofu",
+    "dinner": "scramble-wrap"
+  },
+  "Wednesday": {
+    "breakfast": "oats-overnight-berry",
+    "lunch": "scramble-wrap",
+    "dinner": "mediterranean-bowl-tofu"
+  },
+  "Thursday": {
+    "breakfast": "oats-overnight-berry",
+    "lunch": "mediterranean-bowl-tofu",
+    "dinner": "paneer-tikka-wrap"
+  },
+  "Friday": {
+    "breakfast": "oats-pb-banana",
+    "lunch": "paneer-tikka-wrap",
+    "dinner": "pasta-chicken"
+  },
+  "Saturday": {
+    "breakfast": "oats-savory-egg",
+    "lunch": "pasta-chicken",
+    "dinner": "mediterranean-bowl-chicken"
+  },
+  "Sunday": {
+    "breakfast": "oats-overnight-berry",
+    "lunch": "mediterranean-bowl-chicken",
+    "dinner": "chickpea-curry"
+  }
+}

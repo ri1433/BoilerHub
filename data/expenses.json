@@ -1,0 +1,16 @@
+[
+  {
+    "id": "exp-1782848537761",
+    "desc": "Boba Tea",
+    "amount": 7.5,
+    "category": "academic",
+    "date": "2026-06-30"
+  },
+  {
+    "id": "exp-1782851154190",
+    "desc": "food",
+    "amount": 2,
+    "category": "academic",
+    "date": "2026-06-30"
+  }
+]

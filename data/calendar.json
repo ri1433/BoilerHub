@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cal-e-1",
+    "title": "SYS 500 Class",
+    "type": "class",
+    "day": "Monday",
+    "time": "1:30 PM",
+    "desc": "Rawls 2020"
+  },
+  {
+    "id": "cal-e-2",
+    "title": "IE 546 Class",
+    "type": "class",
+    "day": "Monday",
+    "time": "3:00 PM",
+    "desc": "Grissom 130"
+  },
+  {
+    "id": "cal-e-3",
+    "title": "MGMT 600 Class",
+    "type": "class",
+    "day": "Tuesday",
+    "time": "10:30 AM",
+    "desc": "Rawls 1010"
+  },
+  {
+    "id": "cal-e-4",
+    "title": "SYS 500 Class",
+    "type": "class",
+    "day": "Wednesday",
+    "time": "1:30 PM",
+    "desc": "Rawls 2020"
+  },
+  {
+    "id": "cal-e-5",
+    "title": "IE 546 Class",
+    "type": "class",
+    "day": "Wednesday",
+    "time": "3:00 PM",
+    "desc": "Grissom 130"
+  },
+  {
+    "id": "cal-e-6",
+    "title": "MGMT 600 Class",
+    "type": "class",
+    "day": "Thursday",
+    "time": "10:30 AM",
+    "desc": "Rawls 1010"
+  },
+  {
+    "id": "cal-e-7",
+    "title": "Trash & Recycling Duty",
+    "type": "chore",
+    "day": "Tuesday",
+    "time": "7:00 PM",
+    "desc": "Rishith's turn this week"
+  },
+  {
+    "id": "cal-e-8",
+    "title": "Kitchen Counter Wipe",
+    "type": "chore",
+    "day": "Thursday",
+    "time": "6:00 PM",
+    "desc": "Rotate: Rishith & B"
+  },
+  {
+    "id": "cal-e-9",
+    "title": "Common Room Vacuuming",
+    "type": "chore",
+    "day": "Saturday",
+    "time": "11:00 AM",
+    "desc": "Shared deep clean"
+  },
+  {
+    "id": "cal-e-10",
+    "title": "Fridge Shelf Wipe",
+    "type": "chore",
+    "day": "Sunday",
+    "time": "5:00 PM",
+    "desc": "Shared chore"
+  },
+  {
+    "id": "cal-e-1782849797235",
+    "title": "cleaning",
+    "type": "chore",
+    "day": "Monday",
+    "time": "6:00 PM",
+    "desc": ""
+  }
+]

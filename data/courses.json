@@ -1,0 +1,18 @@
+[
+  {
+    "code": "MGMT 600",
+    "name": "Financial Management",
+    "prof": "Dr. B. Jones",
+    "loc": "Rawls Hall 1010",
+    "schedule": "Tue/Thu 10:30 AM - 11:45 AM",
+    "credits": 3
+  },
+  {
+    "code": "IE 546",
+    "name": "Economic Decisions in Engineering",
+    "prof": "Dr. C. Davis",
+    "loc": "Grissom Hall 130",
+    "schedule": "Mon/Wed 3:00 PM - 4:15 PM",
+    "credits": 3
+  }
+]

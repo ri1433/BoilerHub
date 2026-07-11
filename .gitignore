@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production / Builds
+dist/
+build/
+.svelte-kit
+.next
+out/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+career-ops/.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output PDFs and temporary reports
+career-ops/output/*.pdf
+career-ops/output/*.html
+career-ops/output/*.tmp
+career-ops/data/*.tmp
+career-ops/data/model-blacklist.json

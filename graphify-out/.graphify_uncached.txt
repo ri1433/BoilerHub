@@ -1,0 +1,13 @@
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/.agents/rules/graphify.md
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/.agents/workflows/graphify.md
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/.github/workflows/scrape-jobs.yml
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/README.md
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/frontend/README.md
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/frontend/index.html
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/index.html
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/scripts/requirements.txt
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/frontend/public/favicon.svg
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/frontend/public/icons.svg
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/frontend/src/assets/hero.png
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/frontend/src/assets/react.svg
+/Users/rishithramakrishnan/Documents/coding/food/BoilerHub/frontend/src/assets/vite.svg

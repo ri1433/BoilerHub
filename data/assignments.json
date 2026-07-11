@@ -1,0 +1,24 @@
+[
+  {
+    "id": "task-2",
+    "title": "Case Study 1 - Cash Flow Analysis",
+    "course": "MGMT 600",
+    "due": "2026-09-15",
+    "completed": false
+  },
+  {
+    "id": "task-3",
+    "title": "IE 546 Midterm Prep Quiz",
+    "course": "IE 546",
+    "due": "2026-09-22",
+    "completed": false
+  },
+  {
+    "id": "task-1782821654675",
+    "title": "Read chapter 5 of textbook",
+    "course": "SYS 500",
+    "due": "2026-09-30",
+    "notes": "",
+    "completed": false
+  }
+]
