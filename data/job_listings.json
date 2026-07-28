@@ -1,5 +1,31 @@
 [
   {
+    "id": "listing-6ce2720b971c",
+    "title": "Drexel University Co-op: Software Engineering/Full stack development",
+    "company": "SRI International",
+    "location": "Princeton, NJ",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Fall 2026",
+    "url": "https://careers-sri.icims.com/jobs/6432/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs (README-Off-Season.md)",
+    "dateFound": "2026-07-28",
+    "term": "Fall 2026"
+  },
+  {
+    "id": "listing-58fe51a8d932",
+    "title": "Product Engineer Intern",
+    "company": "East Penn Manufacturing Company",
+    "location": "Ann Arbor, MI",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Fall 2027",
+    "url": "https://careers-eastpennmanufacturing.icims.com/jobs/30021/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs (README-Off-Season.md)",
+    "dateFound": "2026-07-28",
+    "term": "Fall 2027"
+  },
+  {
     "id": "listing-3f0538e5e144",
     "title": "Product & Quality Specialist Apprentice",
     "company": "TJX",
