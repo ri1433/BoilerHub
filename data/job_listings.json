@@ -1,5 +1,18 @@
 [
   {
+    "id": "listing-2d2851c6c846",
+    "title": "Head of International Product / Group Product Manager - Customer Experience",
+    "company": "Deliveroo",
+    "location": "United Kingdom - Home Office",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Spring 2027",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/head-of-international-product-group-product-manager-customer-experience-london-418541",
+    "source": "Arbeitnow",
+    "dateFound": "2026-08-14",
+    "term": "unspecified"
+  },
+  {
     "id": "listing-4e771a8316ac",
     "title": "Product Solutions and Operations Intern - Commerce Ads",
     "company": "TikTok",
@@ -2585,18 +2598,5 @@
     "source": "SimplifyJobs (README.md)",
     "dateFound": "2026-07-15",
     "term": "Summer 2026"
-  },
-  {
-    "id": "listing-dbf535d3b788",
-    "title": "Product Management Co-op",
-    "company": "Global Relay",
-    "location": "Vancouver, BC, Canada",
-    "jobType": "onsite",
-    "salary": "",
-    "startDate": "Fall 2026",
-    "url": "https://www.globalrelay.com/careers/jobs?gh_jid=6112647004&utm_source=Simplify&ref=Simplify",
-    "source": "SimplifyJobs (README-Off-Season.md)",
-    "dateFound": "2026-07-15",
-    "term": "Fall 2026"
   }
 ]
