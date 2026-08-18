@@ -1,5 +1,18 @@
 [
   {
+    "id": "listing-97b823b986e0",
+    "title": "Full Stack Web Development Co-op - Spring 2027",
+    "company": "Draper",
+    "location": "Cambridge, MA",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Spring 2027",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Full-Stack-Web-Development-Co-Op--Spring-2027-_JR002832-1?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs (README-Off-Season.md)",
+    "dateFound": "2026-08-18",
+    "term": "Spring 2027"
+  },
+  {
     "id": "listing-14addec27582",
     "title": "Intern (m/f/d) Vision Software Development",
     "company": "Agile Robots SE - Personio",
@@ -2585,18 +2598,5 @@
     "source": "SimplifyJobs (README-Off-Season.md)",
     "dateFound": "2026-07-18",
     "term": "Fall 2026"
-  },
-  {
-    "id": "listing-7d131cb10487",
-    "title": "Product Development Intern",
-    "company": "Solid Power",
-    "location": "Thornton, CO",
-    "jobType": "onsite",
-    "salary": "",
-    "startDate": "Summer 2026",
-    "url": "https://job-boards.greenhouse.io/solidpower/jobs/6118972004?utm_source=Simplify&ref=Simplify",
-    "source": "SimplifyJobs (README.md)",
-    "dateFound": "2026-07-18",
-    "term": "Summer 2026"
   }
 ]
