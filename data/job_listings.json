@@ -1,5 +1,31 @@
 [
   {
+    "id": "listing-e8ed4b292cfb",
+    "title": "Algorithm Development Engineer Intern",
+    "company": "Analog Devices",
+    "location": "Wilmington, MA",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Fall 2026",
+    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Algorithm-Development-Engineer-Intern_R265306-1?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs (README-Off-Season.md)",
+    "dateFound": "2026-08-22",
+    "term": "Fall 2026"
+  },
+  {
+    "id": "listing-03adfeae0bfe",
+    "title": "Product Operations Intern/Working Student (f/m/d)",
+    "company": "Liqid Lig",
+    "location": "Berlin",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Spring 2027",
+    "url": "https://www.arbeitnow.com/jobs/companies/liqid-lig/product-operations-intern-working-student-berlin-113113",
+    "source": "Arbeitnow",
+    "dateFound": "2026-08-22",
+    "term": "unspecified"
+  },
+  {
     "id": "listing-c8eee65a63d3",
     "title": "AI Product Manager Intern - Product Social",
     "company": "TikTok",
@@ -2572,31 +2598,5 @@
     "source": "SimplifyJobs (README-Off-Season.md)",
     "dateFound": "2026-07-29",
     "term": "Fall 2026"
-  },
-  {
-    "id": "listing-6ce2720b971c",
-    "title": "Drexel University Co-op: Software Engineering/Full stack development",
-    "company": "SRI International",
-    "location": "Princeton, NJ",
-    "jobType": "onsite",
-    "salary": "",
-    "startDate": "Fall 2026",
-    "url": "https://careers-sri.icims.com/jobs/6432/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
-    "source": "SimplifyJobs (README-Off-Season.md)",
-    "dateFound": "2026-07-28",
-    "term": "Fall 2026"
-  },
-  {
-    "id": "listing-58fe51a8d932",
-    "title": "Product Engineer Intern",
-    "company": "East Penn Manufacturing Company",
-    "location": "Ann Arbor, MI",
-    "jobType": "onsite",
-    "salary": "",
-    "startDate": "Fall 2027",
-    "url": "https://careers-eastpennmanufacturing.icims.com/jobs/30021/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
-    "source": "SimplifyJobs (README-Off-Season.md)",
-    "dateFound": "2026-07-28",
-    "term": "Fall 2027"
   }
 ]
