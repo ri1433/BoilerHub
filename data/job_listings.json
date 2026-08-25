@@ -1,5 +1,18 @@
 [
   {
+    "id": "listing-5e30eeefff29",
+    "title": "Principal Product Manager, International Mid-Market",
+    "company": "Toast",
+    "location": "London",
+    "jobType": "hybrid",
+    "salary": "",
+    "startDate": "Spring 2027",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/toast/principal-product-manager-international-mid-market-london-146793",
+    "source": "Arbeitnow",
+    "dateFound": "2026-08-25",
+    "term": "unspecified"
+  },
+  {
     "id": "listing-22f0e7e31bce",
     "title": "Web Development Intern - Marketing & Communications",
     "company": "University of Nevada, Reno",
@@ -2585,18 +2598,5 @@
     "source": "SimplifyJobs (README-Off-Season.md)",
     "dateFound": "2026-08-03",
     "term": "Fall 2026"
-  },
-  {
-    "id": "listing-af74986ede5d",
-    "title": "Power Platform Intern",
-    "company": "Truland Equipment",
-    "location": "Fort Wayne, IN",
-    "jobType": "onsite",
-    "salary": "",
-    "startDate": "Unspecified Term",
-    "url": "",
-    "source": "SimplifyJobs (README-Off-Season.md)",
-    "dateFound": "2026-08-03",
-    "term": "Unspecified Term"
   }
 ]
