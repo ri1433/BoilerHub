@@ -1,5 +1,44 @@
 [
   {
+    "id": "listing-e8bba45afef7",
+    "title": "Digital Product Analyst Intern",
+    "company": "American Express",
+    "location": "NYC",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Summer 2026",
+    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011918?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs (README.md)",
+    "dateFound": "2026-08-25",
+    "term": "Summer 2026"
+  },
+  {
+    "id": "listing-a47c19673c24",
+    "title": "Product Management Intern - Product Innovation - Credit & Fraud Risk",
+    "company": "",
+    "location": "NYC",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Summer 2026",
+    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011992?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs (README.md)",
+    "dateFound": "2026-08-25",
+    "term": "Summer 2026"
+  },
+  {
+    "id": "listing-46acf142d6a1",
+    "title": "Web Development Intern",
+    "company": "Nebo",
+    "location": "Atlanta, GA",
+    "jobType": "onsite",
+    "salary": "",
+    "startDate": "Fall 2026",
+    "url": "https://neboagency.applytojob.com/apply/AFMqe9Jb7b/Web-Development-Intern?utm_source=Simplify&ref=Simplify",
+    "source": "SimplifyJobs (README-Off-Season.md)",
+    "dateFound": "2026-08-25",
+    "term": "Fall 2026"
+  },
+  {
     "id": "listing-5c32af1fd379",
     "title": "Product Engineering Intern - Electronics Hardware Design",
     "company": "Cadence Design Systems",
@@ -2559,44 +2598,5 @@
     "source": "SimplifyJobs (README-Off-Season.md)",
     "dateFound": "2026-08-04",
     "term": "Fall 2026"
-  },
-  {
-    "id": "listing-51a5c0fcfb82",
-    "title": "Business Development Intern - San Francisco / Berlin / Remote",
-    "company": "Uplane",
-    "location": "Berlin",
-    "jobType": "remote",
-    "salary": "",
-    "startDate": "Spring 2027",
-    "url": "https://www.arbeitnow.com/jobs/companies/uplane/business-development-intern-san-francisco-berlin-remote-266007",
-    "source": "Arbeitnow",
-    "dateFound": "2026-08-04",
-    "term": "unspecified"
-  },
-  {
-    "id": "listing-34af306e1a77",
-    "title": "Product Development Intern - Product Development - Consumer Services",
-    "company": "American Express",
-    "location": "NYC",
-    "jobType": "onsite",
-    "salary": "",
-    "startDate": "Summer 2026",
-    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011571?utm_source=Simplify&ref=Simplify",
-    "source": "SimplifyJobs (README.md)",
-    "dateFound": "2026-08-03",
-    "term": "Summer 2026"
-  },
-  {
-    "id": "listing-b03250784067",
-    "title": "Digital Product Analyst Intern",
-    "company": "",
-    "location": "NYC",
-    "jobType": "onsite",
-    "salary": "",
-    "startDate": "Summer 2026",
-    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011918?utm_source=Simplify&ref=Simplify",
-    "source": "SimplifyJobs (README.md)",
-    "dateFound": "2026-08-03",
-    "term": "Summer 2026"
   }
 ]
